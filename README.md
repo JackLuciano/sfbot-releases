@@ -1,4 +1,4 @@
-# sfbot
+# Fidget Forge
 
 A multi-character Shakes & Fidget bot for Windows. It plays all your characters around the clock
 in the background: quests and expeditions, arena, dungeons, fortress, underworld, pets, guild,
