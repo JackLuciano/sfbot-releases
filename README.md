@@ -22,14 +22,43 @@ The installer is not code-signed, so Windows SmartScreen may warn the first time
 
 ## Features
 
-- Add characters by Shakes & Fidget account or by single character login.
-- Switch every module on or off per character, with presets and a dungeon-stop strategy.
-- Spends Gold only by default; mushroom spending has a floor and a weekly budget.
-- Optional AI assistant (Claude, OpenAI, Gemini and more, with your own API key) that explains
-  what happened and proposes setting changes.
-- English and Hungarian interface.
+- Add characters by Shakes & Fidget account or by single character login; new characters on
+  your account are offered automatically.
+- Every number and timer of each character on one page, with the game's own item pictures for
+  your gear, backpack and missing Scrapbook items.
+- Switch every module on or off per character, with goals, groups, presets and a dungeon-stop
+  strategy for all characters.
+- Spends Gold only by default; mushroom spending has a floor and weekly budgets.
+- Statistics: where the XP and Gold come from, what mushrooms bought, opponents, forecasts.
+- Optional AI assistant (Claude, OpenAI, Gemini and more, with your own API key) that sees
+  everything about your characters and proposes setting changes.
+- Dark and light theme, accent colors, English and Hungarian interface.
+
+### Character page
+
+![Character](screenshots/character.png)
+
+### Gear and backpack
+
+![Gear and backpack](screenshots/char-gear.png)
+
+### Every number and timer
+
+![Everything](screenshots/char-all.png)
+
+### Scrapbook with the missing items
+
+![Scrapbook](screenshots/album.png)
+
+### Dungeon stop on every character
+
+![Dungeon stop](screenshots/strategy-all.png)
+
+### Settings
 
 ![Settings](screenshots/settings.png)
+
+### AI assistant
 
 ![Assistant](screenshots/assistant.png)
 
